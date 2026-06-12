@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Mehebub Islam - Professional Developer Portfolio. Exploring Software Engineering, AI/ML, and Web Development.">
+    <title>Mehebub Islam | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dark-theme">
+
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <canvas id="particleCanvas"></canvas>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">MI<span>.</span></a>
+            <nav class="nav-links">
+                <a href="#hero" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Timeline</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="section-padding scroll-reveal">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1>Hi, I'm <span class="highlight">Mehebub Islam</span></h1>
+                    <h2>I am a <span id="typing-text"></span><span class="cursor">&nbsp;</span></h2>
+                    <p>Crafting high-performance software solutions, exploring intelligent AI/ML models, and designing
+                        modern, sleek web experiences with cutting-edge tools.</p>
+                    <div class="hero-btns">
+                        <a href="#contact" class="btn btn-primary">Let's Talk</a>
+                        <a href="Mehebub_Islam_Resume.pdf" class="btn btn-secondary" download="Mehebub_Islam_Resume.pdf"><i class="fas fa-download"></i> Download
+                            Resume</a>
+                    </div>
+                </div>
+                <div class="hero-img-container">
+                    <div class="image-glass-frame">
+                        <img src="profile.jpg" alt="Mehebub Islam Profile"
+                            onerror="this.src='https://via.placeholder.com/350x350/111827/ffffff?text=Mehebub+Islam'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="scroll-reveal">
+            <div class="stats-grid">
+                <div class="stat-card glass-card">
+                    <i class="fas fa-check-circle stat-icon"></i>
+                    <h3 class="counter" data-target="12">0</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-card glass-card">
+                    <i class="fas fa-laptop-code stat-icon"></i>
+                    <h3 class="counter" data-target="15">0</h3>
+                    <p>Technologies Learned</p>
+                </div>
+                <div class="stat-card glass-card">
+                    <i class="fab fa-github stat-icon"></i>
+                    <h3 class="counter" data-target="45">0</h3>
+                    <p>GitHub Repositories</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section-padding scroll-reveal">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-container glass-card">
+                <div class="about-text">
+                    <p>I am a passionate developer committed to building scalable systems and elegant digital solutions.
+                        With a deep foundation in computer science principles, I bridge the gap between heavy software
+                        systems engineering and interactive UI design.</p>
+                    <p>Whether optimizing data management systems, tailoring machine learning algorithms, or crafting
+                        sleek glassmorphic interfaces, my goal is always focused on performance, accessibility, and
+                        clean architectural design.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section-padding scroll-reveal">
+            <h2 class="section-title">Education Timeline</h2>
+            <div class="timeline">
+                <div class="timeline-item left glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2023 - Present</div>
+                    <h3>Bachelor of Technology in Computer Science</h3>
+                    <p>Focusing deeply on Core Algorithms, Advanced Data Structures, Artificial Intelligence, and
+                        Software Engineering methodologies.</p>
+                </div>
+                <div class="timeline-item right glass-card">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">2021 - 2023</div>
+                    <h3>Higher Secondary Education</h3>
+                    <p>Specialized in Physics, Chemistry, and Higher Mathematics. Developed early foundations for logic
+                        systems and programming paradigms.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section-padding scroll-reveal">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="search-container">
+                <input type="text" id="skill-search" placeholder="Search skills (e.g., C, Python, ML)...">
+            </div>
+            <div class="skills-grid" id="skills-list">
+                <div class="skill-card glass-card" data-skill="c algorithms systems">
+                    <div class="skill-info">
+                        <span>C Programming & Architecture</span>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                    <div class="progress-line"><span style="width: 90%;"></span></div>
+                </div>
+                <div class="skill-card glass-card" data-skill="python machine learning ai data science">
+                    <div class="skill-info">
+                        <span>Python (AI/ML)</span>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="progress-line"><span style="width: 85%;"></span></div>
+                </div>
+                <div class="skill-card glass-card" data-skill="html css javascript frontend web">
+                    <div class="skill-info">
+                        <span>Web Development (HTML/CSS/JS)</span>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="progress-line"><span style="width: 95%;"></span></div>
+                </div>
+                <div class="skill-card glass-card" data-skill="sql databases backend student management">
+                    <div class="skill-info">
+                        <span>Database Management (SQL)</span>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="progress-line"><span style="width: 80%;"></span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section-padding scroll-reveal">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="systems">Systems / C</button>
+                <button class="filter-btn" data-filter="ai-ml">AI / ML</button>
+                <button class="filter-btn" data-filter="web">Web Apps</button>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card glass-card" data-category="systems">
+                    <div class="project-content">
+                        <h3>2D Graphics Editor in C</h3>
+                        <p>A low-level graphic processing subsystem rendering native shape matrices, line drawing
+                            variations, and color rendering pipelines entirely structured in procedural C.</p>
+                        <div class="project-tags">
+                            <span>C</span>
+                            <span>Graphics API</span>
+                            <span>Data Structures</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass-card" data-category="ai-ml">
+                    <div class="project-content">
+                        <h3>Mental Health Support Agent</h3>
+                        <p>An intelligent Conversational Assistant architecture utilizing refined NLP tokenization
+                            schemas to gauge distress triggers and process helpful prompt loops contextually.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>NLP</span>
+                            <span>Transformers</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass-card" data-category="systems">
+                    <div class="project-content">
+                        <h3>Student Management System</h3>
+                        <p>A resilient system featuring robust multi-index file storage logic, automated record
+                            validation, and safe administrative CRUD operational routing.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>File Handling</span>
+                            <span>RDBMS Logic</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass-card" data-category="ai-ml">
+                    <div class="project-content">
+                        <h3>AI/ML Pipeline Projects</h3>
+                        <p>A sequence of predictive regressions, automated data pipelines, and computer vision
+                            classification nodes targeted at identifying system anomalies accurately.</p>
+                        <div class="project-tags">
+                            <span>Scikit-Learn</span>
+                            <span>TensorFlow</span>
+                            <span>NumPy</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card glass-card" data-category="web">
+                    <div class="project-content">
+                        <h3>E-Portfolio Website</h3>
+                        <p>The modern, fully productionized glassmorphic responsive design platform you are witnessing
+                            right now. Optimized perfectly for all displays.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3 Vanilla</span>
+                            <span>ES6 JS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="achievements-certs" class="section-padding scroll-reveal">
+            <div class="dual-grid">
+                <div class="achievements-wrapper">
+                    <h2 class="section-title">Achievements</h2>
+                    <ul class="styled-list">
+                        <li class="glass-card"><i class="fas fa-trophy text-accent"></i> Secured top standings in
+                            regional college hackathons focused on systems engineering.</li>
+                        <li class="glass-card"><i class="fas fa-star text-accent"></i> Solved 300+ algorithmic data
+                            structure problems across modern competitive coding test beds.</li>
+                    </ul>
+                </div>
+                <div class="certs-wrapper">
+                    <h2 class="section-title">Certifications</h2>
+                    <ul class="styled-list">
+                        <li class="glass-card"><i class="fas fa-certificate text-accent"></i> Advanced Machine Learning
+                            Professional Specialization</li>
+                        <li class="glass-card"><i class="fas fa-certificate text-accent"></i> Full Stack Web Deployment
+                            Architecture Credential</li>
+                        <li class="glass-card"><i class="fas fa-certificate text-accent"></i> Data Analysis with Python from IBM</li>
+                        <li class="glass-card"><i class="fas fa-certificate text-accent"></i> Data Visualization with Python from IBM</li>
+                        <li class="glass-card"><i class="fas fa-certificate text-accent"></i> Python 101 for Data Science from IBM</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-padding scroll-reveal">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info-panel glass-card">
+                    <h3>Contact Information</h3>
+                    <p>Have a complex architectural challenge or an engineering role you are aiming to fulfill? Let's
+                        connect immediately.</p>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:mehebubislam137@gmail.com">mehebubislam137@gmail.com</a>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+919382604493">9382604493</a>
+                    </div>
+                    <div class="info-item">
+                        <i class="fab fa-github"></i>
+                        <a href="https://github.com/" target="_blank">github.com/mehebub</a>
+                    </div>
+                    <div class="social-icons-row">
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/" target="_blank" aria-label="GitHub"><i
+                                class="fab fa-github"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+
+                <form id="contact-form" class="contact-form-element glass-card" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" required placeholder="Your Name">
+                        <span class="error-msg">Name is required</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" required placeholder="your.email@domain.com">
+                        <span class="error-msg">Please enter a valid email target</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required placeholder="Your message details..."></textarea>
+                        <span class="error-msg">Message box cannot be empty</span>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message <i
+                            class="fas fa-paper-plane"></i></button>
+                    <div id="form-success-alert" class="success-alert">Message validation verified and processed!</div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Mehebub Islam. Built with passion, modern glassmorphism layouts, and clean code principles.</p>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to Top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
